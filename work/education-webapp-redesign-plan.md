@@ -11,7 +11,7 @@ AGENTS.md 없음. EDUCATION_DESIGN.md 없음. 적용: PRODUCT.md, DESIGN.md, 00-
 
 ## Skill 게이트
 
-- impeccable: runtime-loaded, /Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md
+- impeccable: runtime-loaded, ~/.codex/skills/impeccable/SKILL.md
 - ui-ux-pro-max: runtime-cli success, design-system/tomography-reconstruction-lab/MASTER.md
 - redesign-existing-projects: runtime-loaded
 - imagegen: available, this pass not run
